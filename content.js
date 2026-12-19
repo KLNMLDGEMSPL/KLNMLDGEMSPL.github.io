@@ -5,7 +5,7 @@ const portfolio = {
   initials: "CK",
   title: "Python 开发与数据采集",
   summary: "用代码把开放数据变成可理解的信息。我专注网页采集、数据清洗与自动化流程。",
-  status: "科技是第一生产力",
+  status: "沉睡中？？！",
   location: "中国 · 厦门",
   email: "15105972240@163.com",
   github: "https://github.com/KLNMLDGEMSPL/KLNMLDGEMSPL.github.io",
